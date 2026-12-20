@@ -1,4 +1,4 @@
-# Cadence — Roadmap, Platform Matrix & Testing Strategy
+# Slutty Rabbit Productions — Roadmap, Platform Matrix & Testing Strategy
 
 ## 1. Feature Implementation Status Matrix
 

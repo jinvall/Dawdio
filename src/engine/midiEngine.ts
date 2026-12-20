@@ -26,7 +26,7 @@ function writeU16(val: number): number[] {
 /**
  * Pure TypeScript Standard MIDI File (Format 0) exporter.
  */
-export function exportNotesToMidiBlob(notes: MidiNote[], bpm: number, trackName = 'Cadence Pattern'): Blob {
+export function exportNotesToMidiBlob(notes: MidiNote[], bpm: number, trackName = 'Slutty Rabbit Pattern'): Blob {
   const ticksPerQuarter = 480;
   const ticksPerStep = ticksPerQuarter / 4; // 16th-note step = 120 ticks
 

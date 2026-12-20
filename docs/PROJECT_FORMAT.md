@@ -1,4 +1,4 @@
-# Cadence Universal Project Format (`cadence-project` v1.0.0)
+# Slutty Rabbit Productions Universal Project Format (`slutty-rabbit-project` v1.0.0)
 
 ## 1. Design Goals
 
@@ -11,7 +11,7 @@
 
 ```json
 {
-  "format": "cadence-project",
+  "format": "slutty-rabbit-project",
   "schemaVersion": "1.0.0",
   "id": "uuid",
   "metadata": {
@@ -52,5 +52,5 @@
 
 1. **Atomic Save**: Writes serialize to a staging string, validate required fields, rotate the previous valid save to `cadence_backup_prev`, and then update `cadence_active_project`.
 2. **Autosave Recovery**: Periodic recovery snapshots persist every 15 seconds while dirty, allowing restoration after unexpected tab close or crash.
-3. **Validation**: Imported `.cadence.json` files are parsed and checked for format identifier, numeric bounds (BPM 30–300, gain bounds, step counts), and orphaned references.
+3. **Validation**: Imported `.srp.json` files are parsed and checked for format identifier, numeric bounds (BPM 30–300, gain bounds, step counts), and orphaned references.
 4. **Checksum Tracking**: Imported and recorded audio assets compute a lightweight content checksum stored on the `AudioAssetMeta` record to detect duplicates and corruption.

@@ -1,4 +1,4 @@
-export const PROJECT_FORMAT = 'cadence-project';
+export const PROJECT_FORMAT = 'slutty-rabbit-project';
 export const PROJECT_SCHEMA_VERSION = '1.0.0';
 
 export type ScaleName =

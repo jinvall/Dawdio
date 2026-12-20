@@ -1,5 +1,5 @@
 {
-  "name": "Cadence Studio",
+  "name": "Slutty Rabbit Productions",
   "description": "Cross-platform digital audio workstation with real-time synthesis, step sequencing, piano roll, multitrack arrangement, mixer, effects, audio recording, automation, and WAV/MIDI export.",
   "requestFramePermissions": ["microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

@@ -75,15 +75,15 @@ export function TransportBar({
       <div className="flex flex-wrap items-center justify-between gap-3 px-3 py-2 lg:flex-nowrap lg:px-4">
         {/* Brand + Project Name */}
         <div className="flex min-w-0 items-center gap-3 shrink-0">
-          <span className="text-base font-bold tracking-tight text-[var(--daw-text)] whitespace-nowrap shrink-0">
-            Cadence
+          <span className="text-sm font-bold tracking-tight text-[var(--daw-text)] whitespace-nowrap shrink-0 sm:text-base">
+            Slutty Rabbit Productions
           </span>
           <span className="hidden h-4 w-px bg-[var(--daw-border)] sm:inline-block" aria-hidden="true" />
           <input
             aria-label="Project title"
             value={project.metadata.title}
             onChange={(e) => onRenameProject(e.target.value)}
-            className="w-32 truncate rounded bg-transparent px-1.5 py-1 text-sm font-medium text-[var(--daw-text)] hover:bg-[var(--daw-surface-alt)] focus:bg-[var(--daw-surface-alt)] focus:outline-none focus:ring-1 focus:ring-[var(--daw-accent)] sm:w-44"
+            className="w-24 truncate rounded bg-transparent px-1.5 py-1 text-sm font-medium text-[var(--daw-text)] hover:bg-[var(--daw-surface-alt)] focus:bg-[var(--daw-surface-alt)] focus:outline-none focus:ring-1 focus:ring-[var(--daw-accent)] sm:w-32"
           />
           <span className="hidden text-[11px] text-[var(--daw-text-muted)] xl:inline whitespace-nowrap">
             {saveStatus === 'saved'

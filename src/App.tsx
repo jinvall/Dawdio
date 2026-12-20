@@ -51,14 +51,16 @@ const INITIAL_METERS: MeterSnapshot = {
 
 export default function App() {
   const initialLoad = useMemo(() => loadSavedProject(), []);
-  const [project, setProject] = useState<UniversalProject>(
+  const initialProject = useMemo(
     () => initialLoad.project ?? createProjectFromTemplate('groove'),
+    [initialLoad],
   );
+  const [project, setProject] = useState<UniversalProject>(initialProject);
   const [historyPast, setHistoryPast] = useState<UniversalProject[]>([]);
   const [historyFuture, setHistoryFuture] = useState<UniversalProject[]>([]);
   const [activeTab, setActiveTab] = useState<WorkspaceTab>('rack');
   const [selectedChannelId, setSelectedChannelId] = useState<string>(
-    () => (initialLoad.project ?? createProjectFromTemplate('groove')).channels[0]?.id ?? '',
+    () => initialProject.channels[0]?.id ?? '',
   );
   const [meters, setMeters] = useState<MeterSnapshot>(INITIAL_METERS);
   const [isDark, setIsDark] = useState(true);

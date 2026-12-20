@@ -1,4 +1,4 @@
-# Cadence Universal DAW — System Architecture
+# Slutty Rabbit Productions Universal DAW — System Architecture
 
 ## 1. Environment Audit
 
@@ -13,7 +13,7 @@ Inspected runtime environment (build sandbox):
 | Native GUI / Build SDKs | Qt 6, CMake, Rust/Cargo, Android SDK, Xcode not installed |
 | Target Delivery Runtime | Modern Web Platform (Web Audio API, Web MIDI API, MediaRecorder, IndexedDB) with Vite + React 19 + TypeScript |
 
-Because this environment is a web-first workspace without native desktop/mobile compilers (Qt 6, CMake, Android NDK, iOS Xcode), the live build ships a **complete Web Audio runtime implementation** backed by a **portable, platform-agnostic versioned project schema (`cadence-project` v1.0.0)** that maps directly onto the long-term C++20 / Qt / native mobile core engine architecture.
+Because this environment is a web-first workspace without native desktop/mobile compilers (Qt 6, CMake, Android NDK, iOS Xcode), the live build ships a **complete Web Audio runtime implementation** backed by a **portable, platform-agnostic versioned project schema (`slutty-rabbit-project` v1.0.0)** that maps directly onto the long-term C++20 / Qt / native mobile core engine architecture.
 
 ## 2. High-Level Architectural Principles
 

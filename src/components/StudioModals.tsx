@@ -45,7 +45,7 @@ export function ProjectModal({
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `${(project.metadata.title || 'cadence-project').toLowerCase().replace(/\s+/g, '-')}.cadence.json`;
+    a.download = `${(project.metadata.title || 'slutty-rabbit-project').toLowerCase().replace(/\s+/g, '-')}.srp.json`;
     a.click();
     URL.revokeObjectURL(url);
     setStatusMsg('Exported universal project JSON (v1.0.0).');
@@ -93,12 +93,12 @@ export function ProjectModal({
               <Save className="h-3.5 w-3.5" /> Save Now
             </button>
             <button type="button" onClick={handleExportJson} className="flex h-8 items-center gap-1.5 rounded border border-[var(--daw-border)] bg-[var(--daw-surface-alt)] px-3 text-[var(--daw-text)]">
-              <Download className="h-3.5 w-3.5" /> Export .cadence.json
+              <Download className="h-3.5 w-3.5" /> Export .srp.json
             </button>
             <button type="button" onClick={() => fileRef.current?.click()} className="flex h-8 items-center gap-1.5 rounded border border-[var(--daw-border)] bg-[var(--daw-surface-alt)] px-3 text-[var(--daw-text)]">
               <Upload className="h-3.5 w-3.5" /> Import JSON
             </button>
-            <input ref={fileRef} type="file" accept=".json,.cadence.json" onChange={handleImportJson} className="hidden" />
+            <input ref={fileRef} type="file" accept=".json,.srp.json,.cadence.json" onChange={handleImportJson} className="hidden" />
           </div>
 
           <div>
@@ -223,7 +223,7 @@ export function ExportModal({
     const url = URL.createObjectURL(result.blob);
     const a = document.createElement('a');
     a.href = url;
-    const base = (project.metadata.title || 'cadence-mix').toLowerCase().replace(/\s+/g, '-');
+    const base = (project.metadata.title || 'slutty-rabbit-mix').toLowerCase().replace(/\s+/g, '-');
     a.download = `${base}-${options.scope}-${options.sampleRate / 1000}k-${options.bitDepth}bit.wav`;
     a.click();
     URL.revokeObjectURL(url);

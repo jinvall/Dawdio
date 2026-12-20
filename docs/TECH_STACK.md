@@ -1,4 +1,4 @@
-# Cadence — Technology Stack & Rationale
+# Slutty Rabbit Productions — Technology Stack & Rationale
 
 ## 1. Active Build Stack (Verified Web Runtime)
 

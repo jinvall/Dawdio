@@ -27,7 +27,8 @@ export function validateProject(raw: unknown): ValidationResult {
   }
 
   const obj = raw as Partial<UniversalProject>;
-  if (obj.format !== PROJECT_FORMAT) {
+  const rawFormat = (raw as { format?: string }).format;
+  if (rawFormat !== PROJECT_FORMAT && rawFormat !== 'cadence-project') {
     errors.push(`Invalid format identifier (expected "${PROJECT_FORMAT}").`);
   }
   if (!obj.schemaVersion) {
